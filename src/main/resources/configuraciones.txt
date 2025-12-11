@@ -1,0 +1,27 @@
+app fabricada con graddle
+
+Ejecucion
+./gradlew bootRun
+
+Rebuild
+./gradlew clean build
+
+Rebuild sin test
+./gradlew build -x test
+
+Ejecutar solo Pruebas
+./gradlew test
+
+Descargar y refrescar dependencias
+./gradlew clean build --refresh-dependencies
+
+Acceso a la Base de Datos postgresql
+
+Acceso a Documentación con Swagger
+http://localhost:8095/swagger-ui/index.html
+
+Url para Pruebas
+file:///D:/PROYECTOS%20PERSONALES/YUUTO%20OFICIAL/build/reports/tests/test/packages/app.yuuto.com.html
+
+Pruebas Ejecucion
+gradlew test
